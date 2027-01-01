@@ -1,0 +1,128 @@
+/* ==========================================================================
+   css/base.css — Reset, Typography, Accessibility, Print Rules
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--font-size-base);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  letter-spacing: var(--letter-spacing-base);
+  line-height: var(--line-height-base);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+h1, h2, h3, .font-heading {
+  font-family: var(--font-serif);
+  color: var(--ink-primary);
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0 0 var(--space-3);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* High-visibility focus indicator for WCAG AA keyboard accessibility */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+/* Minimum 44px touch targets */
+button,
+[role="button"],
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="password"],
+select {
+  min-height: 44px;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--brand-gold);
+  color: var(--ink-on-gold);
+  padding: var(--space-3) var(--space-4);
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: var(--space-3);
+  top: var(--space-3);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Print Certificate Styles */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #print-certificate-root,
+  #print-certificate-root * {
+    visibility: visible !important;
+  }
+
+  #print-certificate-root {
+    position: fixed;
+    inset: 0;
+    background: #FFFFFF !important;
+    color: #0B1F4B !important;
+    padding: 32px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+}

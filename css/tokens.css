@@ -1,0 +1,135 @@
+/* ==========================================================================
+   css/tokens.css — ExamReady Design System Tokens
+   Strict 3-color palette:
+     - Navy:  #0B1F4B
+     - White: #FFFFFF
+     - Gold:  #F5B700
+   All surfaces, borders, muted text, and hover states use pure tints/alphas
+   of these three colors so zero extraneous hues are ever introduced.
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --brand-navy: #0B1F4B;
+  --brand-white: #FFFFFF;
+  --brand-gold: #F5B700;
+
+  /* Light Theme Surface & Ink Tokens (default) */
+  --bg-page: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: rgba(11, 31, 75, 0.04);
+  --bg-elevated: rgba(11, 31, 75, 0.07);
+  --bg-header: #0B1F4B;
+  --bg-gold-soft: rgba(245, 183, 0, 0.16);
+  --bg-gold-med: rgba(245, 183, 0, 0.28);
+  --bg-navy-soft: rgba(11, 31, 75, 0.08);
+  --bg-backdrop: rgba(11, 31, 75, 0.56);
+
+  --ink-primary: #0B1F4B;
+  --ink-secondary: rgba(11, 31, 75, 0.78);
+  --ink-muted: rgba(11, 31, 75, 0.62);
+  --ink-on-navy: #FFFFFF;
+  --ink-on-navy-muted: rgba(255, 255, 255, 0.82);
+  --ink-on-gold: #0B1F4B;
+
+  --border-subtle: rgba(11, 31, 75, 0.14);
+  --border-strong: rgba(11, 31, 75, 0.28);
+  --border-on-navy: rgba(255, 255, 255, 0.22);
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", Cambria, "Noto Serif", serif;
+  --font-dyslexic: "Comic Sans MS", "Trebuchet MS", Verdana, sans-serif;
+  --font-size-base: 16px;
+  --letter-spacing-base: normal;
+  --line-height-base: 1.5;
+
+  /* Spacing Scale (4px / 8px base grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Single Radius Scale */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Elevation / Shadows */
+  --shadow-sm: 0 2px 8px rgba(11, 31, 75, 0.06);
+  --shadow-md: 0 6px 20px rgba(11, 31, 75, 0.09);
+  --shadow-focus: 0 0 0 3px #F5B700;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.6, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-med: 220ms;
+}
+
+/* Dark Theme (Navy-Dominant) */
+[data-theme="dark"] {
+  --bg-page: #0B1F4B;
+  --bg-surface: rgba(255, 255, 255, 0.06);
+  --bg-subtle: rgba(255, 255, 255, 0.08);
+  --bg-elevated: rgba(255, 255, 255, 0.13);
+  --bg-header: rgba(255, 255, 255, 0.05);
+  --bg-gold-soft: rgba(245, 183, 0, 0.20);
+  --bg-gold-med: rgba(245, 183, 0, 0.34);
+  --bg-navy-soft: rgba(255, 255, 255, 0.11);
+  --bg-backdrop: rgba(11, 31, 75, 0.82);
+
+  --ink-primary: #FFFFFF;
+  --ink-secondary: rgba(255, 255, 255, 0.86);
+  --ink-muted: rgba(255, 255, 255, 0.70);
+  --ink-on-navy: #FFFFFF;
+  --ink-on-navy-muted: rgba(255, 255, 255, 0.82);
+  --ink-on-gold: #0B1F4B;
+
+  --border-subtle: rgba(255, 255, 255, 0.18);
+  --border-strong: rgba(255, 255, 255, 0.34);
+  --border-on-navy: rgba(255, 255, 255, 0.24);
+
+  --shadow-sm: 0 2px 10px rgba(11, 31, 75, 0.32);
+  --shadow-md: 0 8px 24px rgba(11, 31, 75, 0.45);
+}
+
+/* Font Size Accessibility Tiers */
+[data-font-size="sm"] {
+  --font-size-base: 14px;
+}
+
+[data-font-size="md"] {
+  --font-size-base: 16px;
+}
+
+[data-font-size="lg"] {
+  --font-size-base: 18px;
+}
+
+/* Dyslexia-Friendly Typography Override */
+[data-dyslexic="true"] {
+  --font-sans: var(--font-dyslexic);
+  --font-serif: var(--font-dyslexic);
+  --letter-spacing-base: 0.03em;
+  --line-height-base: 1.7;
+}
+
+/* Reduced Motion Toggle + OS Preference */
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

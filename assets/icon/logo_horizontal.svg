@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440">
+  <rect width="1600" height="440" fill="#FFFFFF"/>
+  <g transform="translate(80, 60)">
+    <rect width="320" height="320" rx="70" fill="#0B1F4B"/>
+    <g transform="translate(20, 14) scale(0.2734)">
+      <g >
+    <path d="M 472.29 224.94 Q 512.00 206.00 551.71 224.94 L 871.31 377.36 Q 902.00 392.00 871.31 406.64 L 551.71 559.06 Q 512.00 578.00 472.29 559.06 L 152.69 406.64 Q 122.00 392.00 152.69 377.36 Z" fill="#FFFFFF"/>
+    <path d="M 278 518 L 542 644 L 746 518 L 746 654 C 746 708 642 756 512 756 C 382 756 278 708 278 654 Z" fill="#FFFFFF"/>
+    <line x1="196" y1="444" x2="196" y2="608" stroke="#F5B700" stroke-width="34" stroke-linecap="round"/>
+    <circle cx="196" cy="628" r="30" fill="#C89200"/>
+    <circle cx="196" cy="628" r="22" fill="#F5B700"/>
+    <circle cx="720" cy="668" r="198" fill="#0B1F4B"/>
+    <circle cx="720" cy="668" r="162" fill="#C89200"/>
+    <circle cx="714" cy="660" r="158" fill="#F5B700"/>
+    <polyline points="630,664 690,724 804,594"
+      fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+    </g>
+  </g>
+  <text x="462" y="220" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="112" font-weight="800" fill="#0B1F4B" letter-spacing="-2">Offline Quiz App</text>
+  <rect x="464" y="256" width="144" height="14" rx="7" fill="#F5B700"/>
+  <text x="464" y="324" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="40" font-weight="600" fill="#C89200" letter-spacing="1">University Study &amp; Exam Platform</text>
+</svg>

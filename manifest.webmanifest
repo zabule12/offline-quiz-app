@@ -1,0 +1,9 @@
+{
+  "name": "Academic Quiz App",
+  "short_name": "Quiz App",
+  "description": "100% Offline Single-Page University Quiz Platform",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B1F4B"
+}

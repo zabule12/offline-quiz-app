@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="224" ry="224" fill="#0B1F4B"/>
+  <g transform="translate(51.20 41.20) scale(0.9000)">
+    <path d="M 472.29 224.94 Q 512.00 206.00 551.71 224.94 L 871.31 377.36 Q 902.00 392.00 871.31 406.64 L 551.71 559.06 Q 512.00 578.00 472.29 559.06 L 152.69 406.64 Q 122.00 392.00 152.69 377.36 Z" fill="#FFFFFF"/>
+    <path d="M 278 518 L 542 644 L 746 518 L 746 654 C 746 708 642 756 512 756 C 382 756 278 708 278 654 Z" fill="#FFFFFF"/>
+    <line x1="196" y1="444" x2="196" y2="608" stroke="#F5B700" stroke-width="34" stroke-linecap="round"/>
+    <circle cx="196" cy="628" r="30" fill="#C89200"/>
+    <circle cx="196" cy="628" r="22" fill="#F5B700"/>
+    <circle cx="720" cy="668" r="198" fill="#0B1F4B"/>
+    <circle cx="720" cy="668" r="162" fill="#C89200"/>
+    <circle cx="714" cy="660" r="158" fill="#F5B700"/>
+    <polyline points="630,664 690,724 804,594"
+      fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

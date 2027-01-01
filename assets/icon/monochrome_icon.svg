@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <mask id="mono-cut">
+      <rect width="1024" height="1024" fill="#FFFFFF"/>
+      <circle cx="720" cy="668" r="198" fill="#000000"/>
+    </mask>
+    <mask id="chk-hole">
+      <rect width="1024" height="1024" fill="#FFFFFF"/>
+      <polyline points="630,664 690,724 804,594"
+        fill="none" stroke="#000000" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <g transform="translate(102.40 92.40) scale(0.8000)">
+    <path d="M 472.29 224.94 Q 512.00 206.00 551.71 224.94 L 871.31 377.36 Q 902.00 392.00 871.31 406.64 L 551.71 559.06 Q 512.00 578.00 472.29 559.06 L 152.69 406.64 Q 122.00 392.00 152.69 377.36 Z" fill="#FFFFFF"/>
+    <path d="M 278 518 L 542 644 L 746 518 L 746 654 C 746 708 642 756 512 756 C 382 756 278 708 278 654 Z" fill="#FFFFFF" mask="url(#mono-cut)"/>
+    <line x1="196" y1="444" x2="196" y2="608" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round"/>
+    <circle cx="196" cy="628" r="30" fill="#FFFFFF"/>
+    <circle cx="720" cy="668" r="162" fill="#FFFFFF" mask="url(#chk-hole)"/>
+  </g>
+</svg>
